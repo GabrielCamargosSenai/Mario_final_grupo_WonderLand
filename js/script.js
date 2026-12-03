@@ -15,7 +15,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const jumpTip = document.getElementById('jump-tip');
     const difficultyNotice = document.getElementById('difficulty-notice');
     let difficultyNoticeTimer = null;
-
+    
     // Modais e Telas
     const startModal = document.getElementById('start-modal');
     const startForm = document.getElementById('start-form');
@@ -260,7 +260,7 @@ const configuracaoTemas = {
                 nome: 'Bingo',
                 imagem: 'blueyImg/Bingo.gif',
                 obstaculo: 'blueyImg/Vigneta.png',
-                item: 'blueyImg/Balao.png'
+                item: 'blueyImg/balao.png'
             }
         ]
     }
